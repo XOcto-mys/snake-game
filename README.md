@@ -1,15 +1,8 @@
 # Snake Game 贪吃蛇
 
-经典贪吃蛇游戏，Flask + Canvas 实现，浏览器直接运行。
+## 简介
 
-## 快速开始
-
-```bash
-pip install -r requirements.txt
-python app.py
-```
-
-访问 http://localhost:5000
+经典贪吃蛇网页游戏。后端由 Flask 提供 Web 服务，游戏画面与逻辑由原生 HTML/CSS/JavaScript 配合 Canvas 渲染。无需安装客户端或数据库，打开浏览器即可直接游玩。
 
 ## 玩法
 
@@ -18,6 +11,15 @@ python app.py
 - 吃到红色食物得 10 分，蛇身变长
 - 每 50 分速度加快一级
 - 撞墙或撞到自己游戏结束
+
+## 运行方式
+
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+访问 http://localhost:5000
 
 ## 端点
 
